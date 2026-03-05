@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RISKOVA | Consultoría en SG-SST y Gestión del Riesgo</title>
+    <meta name="description"
+        content="Consultora líder en ingeniería preventiva y gestión estratégica del riesgo empresarial en Colombia. Seguridad y Salud en el Trabajo (SG-SST), HSEQ.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Modal Overlay Backdrop (Hidden by default) -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+
+    <!-- Modals Container -->
+    <div id="modals-container">
+        <!-- Objeto Social Modal -->
+        <div class="modal" id="modal-objeto">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Objeto Social Completo</h3>
+                <p><strong>RISKOVA Ingeniería y Gestión S.A.S.</strong></p>
+                <p>La sociedad tendrá como objeto principal la prestación de servicios de consultoría, asesoría, diseño,
+                    implementación, administración, auditoría, interventoría, capacitación y acompañamiento técnico en
+                    sistemas de gestión empresarial, especialmente en Seguridad y Salud en el Trabajo (SG-SST), gestión
+                    integral del riesgo, gestión HSEQ, cumplimiento normativo y fortalecimiento organizacional.</p>
+                <p>En desarrollo de su objeto social, la sociedad podrá:</p>
+                <ul>
+                    <li>Diseñar, estructurar, implementar y evaluar Sistemas de Gestión de Seguridad y Salud en el
+                        Trabajo, de conformidad con la normatividad vigente.</li>
+                    <li>Realizar auditorías internas y externas en sistemas de gestión (ISO 45001, ISO 9001, ISO 14001).
+                    </li>
+                    <li>Desarrollar programas de gestión de continuity de negocio y planes de manejo de crisis.</li>
+                    <li>Brindar tercerización o administración directa de departamentos de seguridad y salud
+                        (Outsourcing).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Código de Ética Modal -->
+        <div class="modal" id="modal-etica">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Código de Ética Corporativo</h3>
+                <p>En RISKOVA actuamos bajo principios de ética profesional, responsabilidad empresarial y compromiso
+                    con la legalidad, garantizando que cada actuación técnica y gerencial responda a estándares de
+                    transparencia, objetividad y respeto por la normatividad vigente.</p>
+                <ul class="modal-list">
+                    <li><strong>1. Integridad:</strong> Actuamos con honestidad, coherencia y rectitud en todas nuestras
+                        decisiones y relaciones comerciales.</li>
+                    <li><strong>2. Legalidad:</strong> Cumplimos estrictamente la normativa aplicable en Seguridad y
+                        Salud en el Trabajo y demás disposiciones legales vigentes.</li>
+                    <li><strong>3. Independencia Técnica:</strong> Emitimos conceptos profesionales basados en
+                        evidencia, análisis técnico y criterio especializado, sin influencia indebida de intereses
+                        externos.</li>
+                    <li><strong>4. Confidencialidad:</strong> Protegemos de manera rigurosa la información estratégica,
+                        técnica y operativa de nuestros clientes.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Cultura Organizacional Modal -->
+        <div class="modal" id="modal-cultura">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Cultura Organizacional Interna</h3>
+                <p>La cultura de RISKOVA se fundamenta en:</p>
+                <ul class="modal-list">
+                    <li><strong>Mentalidad Estratégica:</strong> Cada integrante comprende que su labor impacta la
+                        estabilidad empresarial del cliente.</li>
+                    <li><strong>Disciplina Técnica:</strong> Trabajamos con metodología, planificación y control.
+                    </li>
+                    <li><strong>Mejora Continua:</strong> Revisamos procesos internos y actualizamos conocimientos
+                        constantemente.</li>
+                    <li><strong>Trabajo Colaborativo:</strong> Fomentamos cooperación, respeto profesional y
+                        construcción conjunta de soluciones.</li>
+                    <li><strong>Orientación a Resultados:</strong> Nuestro objetivo no es entregar documentos, sino
+                        generar impacto medible.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service Details Modals -->
+        <div class="modal" id="modal-srv-1">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Gestión Integral del Riesgo Empresarial</h3>
+                <p>Diseñamos estructuras de control que permiten anticipar, evaluar y mitigar riesgos organizacionales.
+                </p>
+                <ul class="modal-list">
+                    <li>Diagnóstico integral de riesgo empresarial</li>
+                    <li>Matriz de identificación y valoración de riesgos</li>
+                    <li>Evaluación de cumplimiento legal</li>
+                    <li>Diseño de planes estratégicos de intervención</li>
+                    <li>Indicadores y tableros de control</li>
+                    <li>Gestión de continuidad del negocio</li>
+                </ul>
+                <div class="modal-highlight"><strong>Enfoque:</strong> convertir el riesgo en herramienta de
+                    decisión.</div>
+            </div>
+        </div>
+
+        <div class="modal" id="modal-srv-2">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Implementación y Optimización del SG-SST</h3>
+                <p>Diseñamos, implementamos y optimizamos Sistemas de Gestión de Seguridad y Salud en el Trabajo
+                    conforme a la normatividad vigente.</p>
+                <ul class="modal-list">
+                    <li>Implementación completa del SG-SST</li>
+                    <li>Actualización y mejora de sistemas existentes</li>
+                    <li>Auditorías internas</li>
+                    <li>Planes de mejora y cierre de hallazgos</li>
+                    <li>Acompañamiento ante visitas del Ministerio de Trabajo</li>
+                    <li>Diseño de indicadores y gestión documental</li>
+                </ul>
+                <div class="modal-highlight"><strong>Enfoque:</strong> No entregamos documentos; estructuramos
+                    sistemas funcionales.</div>
+            </div>
+        </div>
+
+        <div class="modal" id="modal-srv-3">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Línea HSEQ y Normas ISO</h3>
+                <p>Acompañamos procesos de estructuración, auditoría y certificación en normativas clave de calidad,
+                    medioambiente y seguridad laboral.</p>
+                <ul class="modal-list">
+                    <li>ISO 45001 (Sistemas de Gestión de Seguridad y Salud en el Trabajo)</li>
+                    <li>ISO 9001 (Sistemas de Gestión de Calidad)</li>
+                    <li>ISO 14001 (Sistemas de Gestión Ambiental)</li>
+                    <li>Sistemas Integrados de Gestión</li>
+                </ul>
+                <div class="modal-highlight"><strong>Enfoque:</strong> Preparación firme para certificación real y
+                    fortalecimiento organizacional global.</div>
+            </div>
+        </div>
+
+        <div class="modal" id="modal-srv-4">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Outsourcing Especializado</h3>
+                <p>Ofrecemos tercerización estratégica en el ámbito de la salud y seguridad en el trabajo para un
+                    respaldo contínuo.</p>
+                <ul class="modal-list">
+                    <li>Responsable SG-SST externo garantizado</li>
+                    <li>Coordinador HSEQ dedicado o por proyectos</li>
+                    <li>Estructuración y gestión documental fluida</li>
+                    <li>Seguimiento mensual de indicadores y metas</li>
+                    <li>Acompañamiento técnico permanente y preventivo</li>
+                </ul>
+                <div class="modal-highlight"><strong>Enfoque:</strong> Ideal para empresas que requieren respaldo
+                    profesional continuo y de alto impacto.</div>
+            </div>
+        </div>
+
+        <div class="modal" id="modal-srv-5">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Capacitación y Formación Empresarial</h3>
+                <p>Programas impartidos con un enfoque práctico, técnico y guiado a la normativa, garantizando adopción
+                    organizacional.</p>
+                <ul class="modal-list">
+                    <li>Formación en cultura preventiva organizacional</li>
+                    <li>Capacitación técnica en investigación de accidentes laborales</li>
+                    <li>Gestión avanzada del riesgo laboral y pautas de reacción</li>
+                    <li>Liderazgo en seguridad dirigido a líderes de área</li>
+                    <li>Seminarios de responsabilidad legal y operativa del empleador</li>
+                </ul>
+                <div class="modal-highlight"><strong>Enfoque:</strong> Formación orientada a resultados reales, nunca
+                    solamente teóricos.</div>
+            </div>
+        </div>
+
+        <div class="modal" id="modal-srv-6">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <h3 class="modal-title">Auditoría y Control Organizacional</h3>
+                <p>Nuestros expertos auditan su empresa de manera imparcial, rigurosa y constructiva para garantizar
+                    cumplimiento y excelencia.</p>
+                <ul class="modal-list">
+                    <li>Auditorías internas exhaustivas a sistemas de gestión</li>
+                    <li>Auditorías estrictas de cumplimiento legal (Compliance)</li>
+                    <li>Evaluación rigurosa de desempeño práctico del SG-SST</li>
+                    <li>Análisis estadístico e interpretativo de accidentalidad</li>
+                    <li>Informes ejecutivos altamente pulidos para la alta dirección</li>
+                </ul>
+                <div class="modal-highlight"><strong>Enfoque:</strong> Orientado de manera contundente a la toma de
+                    decisiones gerenciales sostenibles.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><i data-lucide="shield"></i></div>
+                <div class="logo-text">
+                    <h1>RISK<span class="logo-ova">OVA</span></h1>
+                    <span>Ingeniería y Gestión S.A.S.</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#identidad">Identidad</a></li>
+                <li><a href="#valores">Valores</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#politica">Gestión</a></li>
+            </ul>
+            <div class="hamburger">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Consultoría Estratégica en SST & Riesgos</div>
+            <h1 class="hero-title">Seguridad y Prevención con <span>Visión Gerencial</span></h1>
+
+            <div class="hero-statements">
+                <div class="statement-card box-reveal">
+                    <div class="stmt-icon"><i data-lucide="target"></i></div>
+                    <h3>Misión Ejecutiva</h3>
+                    <p>Estructuramos sistemas estratégicos de gestión del riesgo que fortalecen la estabilidad, el
+                        cumplimiento y la competitividad empresarial.</p>
+                </div>
+                <div class="statement-card box-reveal delay-1">
+                    <div class="stmt-icon"><i data-lucide="eye"></i></div>
+                    <h3>Visión Ejecutiva</h3>
+                    <p>Ser una firma consultora líder en ingeniería preventiva y gestión estratégica del riesgo en
+                        Colombia.</p>
+                </div>
+            </div>
+
+            <a href="#servicios" class="btn btn-primary">Conocer Nuestros Servicios <i
+                    data-lucide="arrow-right"></i></a>
+        </div>
+    </header>
+
+    <!-- Identidad y Objeto Social -->
+    <section class="section bg-light" id="identidad">
+        <div class="container section-grid">
+            <div class="content-left fade-in">
+                <h4 class="section-subtitle">Nuestra Identidad</h4>
+                <h2 class="section-title">El Riesgo se Gestiona, <span>No se Ignora</span></h2>
+                <div class="principles-list">
+                    <div class="principle-item">
+                        <i data-lucide="check-circle"></i>
+                        <p><strong>Prevención</strong> antes que corrección.</p>
+                    </div>
+                    <div class="principle-item">
+                        <i data-lucide="check-circle"></i>
+                        <p><strong>Estrategia</strong> antes que improvisación.</p>
+                    </div>
+                    <div class="principle-item">
+                        <i data-lucide="check-circle"></i>
+                        <p><strong>Datos</strong> antes que suposiciones.</p>
+                    </div>
+                    <div class="principle-item">
+                        <i data-lucide="check-circle"></i>
+                        <p>Cumplimiento como mínimo, <strong>excelencia como estándar</strong>.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content-right fade-in text-box">
+                <div class="icon-header"><i data-lucide="building-2"></i></div>
+                <h3>Objeto Social Integral</h3>
+                <p>Nuestra sociedad tiene como objeto principal la prestación de servicios especializados y ejecutivos
+                    de consultoría, diseño, implementación y acompañamiento técnico en sistemas de gestión empresarial,
+                    enfocados en Seguridad y Salud en el Trabajo y gestión del riesgo empresarial.</p>
+                <button class="btn btn-secondary mt-1 open-modal" data-target="modal-objeto">Leer Objeto
+                    Completo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores Corporativos -->
+    <section class="section bg-dark text-white" id="valores">
+        <div class="container center-text fade-in">
+            <h4 class="section-subtitle text-accent">Pilares de Excelencia</h4>
+            <h2 class="section-title">Valores Corporativos</h2>
+            <p class="section-desc text-gray">El modelo de trabajo en RISKOVA se cimienta sobre pilares que garantizan
+                un rigor técnico y protección absoluta hacia nuestros clientes corporativos.</p>
+        </div>
+
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="value-card fade-up">
+                    <div class="val-icon"><i data-lucide="scale"></i></div>
+                    <h4>1. Rigor Técnico</h4>
+                    <p>Actuamos con fundamento normativo, análisis estructurado y criterio profesional, garantizando
+                        soluciones sólidamente sustentadas.</p>
+                </div>
+                <div class="value-card fade-up delay-1">
+                    <div class="val-icon"><i data-lucide="handshake"></i></div>
+                    <h4>2. Integridad Profesional</h4>
+                    <p>Ejercemos con ética, transparencia y responsabilidad, priorizando la protección empresarial y
+                        estricto cumplimiento legal.</p>
+                </div>
+                <div class="value-card fade-up delay-2">
+                    <div class="val-icon"><i data-lucide="shield-check"></i></div>
+                    <h4>3. Enfoque Estratégico</h4>
+                    <p>No implementamos sistemas meramente operativos; diseñamos estructuras que aportan estabilidad,
+                        control y clara ventaja competitiva.</p>
+                </div>
+                <!-- Centered bottom two for aesthetics -->
+                <div class="value-card fade-up offset-col-2">
+                    <div class="val-icon"><i data-lucide="shield-alert"></i></div>
+                    <h4>4. Compromiso Preventivo</h4>
+                    <p>Promovemos una cultura fuerte basada en la anticipación del riesgo y la gestión inteligente y
+                        holística de la seguridad.</p>
+                </div>
+                <div class="value-card fade-up">
+                    <div class="val-icon"><i data-lucide="trending-up"></i></div>
+                    <h4>5. Excelencia Operativa</h4>
+                    <p>Perseguimos incansablemente resultados medibles, mejora continua y eficiencia en cada componente
+                        entregable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios (Jerarquía) -->
+    <section class="section" id="servicios">
+        <div class="container center-text fade-in">
+            <h4 class="section-subtitle">Nuestras Soluciones</h4>
+            <h2 class="section-title">Líneas de <span>Acción Estratégica</span></h2>
+            <p class="section-desc">Diseñamos no para el cumplimiento básico, sino para la resiliencia corporativa
+                superior.</p>
+        </div>
+
+        <div class="container">
+            <div class="services-grid">
+                <!-- Servicio 1 -->
+                <div class="service-card fade-in">
+                    <div class="srv-number">01</div>
+                    <div class="srv-content">
+                        <h3>Gestión Integral del Riesgo Empresarial</h3>
+                        <p>Diseñamos estructuras de control que permiten anticipar, evaluar y mitigar riesgos
+                            organizacionales al más alto nivel.</p>
+                        <button class="btn btn-text open-modal" data-target="modal-srv-1">Ver detalles <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="service-card fade-in delay-1">
+                    <div class="srv-number">02</div>
+                    <div class="srv-content">
+                        <h3>Implementación y Optimización SG-SST</h3>
+                        <p>Soluciones funcionales conformes a la normatividad vigente, dejando atrás los sistemas
+                            meramente archivados.</p>
+                        <button class="btn btn-text open-modal" data-target="modal-srv-2">Ver detalles <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="service-card fade-in delay-2">
+                    <div class="srv-number">03</div>
+                    <div class="srv-content">
+                        <h3>Línea HSEQ y Normas ISO</h3>
+                        <p>Estructuración, auditoría y acompañamiento hacia certificación de ISO 45001, 9001 e ISO 14001
+                            integral.</p>
+                        <button class="btn btn-text open-modal" data-target="modal-srv-3">Ver detalles <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="service-card fade-in">
+                    <div class="srv-number">04</div>
+                    <div class="srv-content">
+                        <h3>Outsourcing Especializado</h3>
+                        <p>Tercerización estratégica de alto nivel en gestión de la seguridad, salud en el trabajo y
+                            calidad ambiental.</p>
+                        <button class="btn btn-text open-modal" data-target="modal-srv-4">Ver detalles <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="service-card fade-in delay-1">
+                    <div class="srv-number">05</div>
+                    <div class="srv-content">
+                        <h3>Capacitación y Formación</h3>
+                        <p>Entrenamiento enfocado a resultados aplicables en la realidad empresarial, alejándose de
+                            modelos solo teóricos.</p>
+                        <button class="btn btn-text open-modal" data-target="modal-srv-5">Ver detalles <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Servicio 6 -->
+                <div class="service-card fade-in delay-2">
+                    <div class="srv-number">06</div>
+                    <div class="srv-content">
+                        <h3>Auditoría y Control</h3>
+                        <p>Evaluaciones profundas del desempeño corporativo con el fin principal de aportar en la toma
+                            de decisiones gerenciales.</p>
+                        <button class="btn btn-text open-modal" data-target="modal-srv-6">Ver detalles <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Propuesta de Valor Diferenciadora dentro de servicios -->
+            <div class="value-proposition fade-up">
+                <h3><i data-lucide="diamond"></i> Lo Que Nos Diferencia</h3>
+                <div class="tags-container">
+                    <span class="tag"><i data-lucide="check"></i> Enfoque gerencial, no operativo</span>
+                    <span class="tag"><i data-lucide="check"></i> Ingeniería aplicada a prevención</span>
+                    <span class="tag"><i data-lucide="check"></i> Sistemas funcionales, no archivados</span>
+                    <span class="tag"><i data-lucide="check"></i> Acompañamiento estratégico</span>
+                    <span class="tag"><i data-lucide="check"></i> Visión empresarial integral</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultura y Etica + Política de gestion -->
+    <section class="section bg-light-alt" id="politica">
+        <div class="container">
+            <div class="accordion-layout">
+                <div class="acc-text fade-in">
+                    <h4 class="section-subtitle">Normativa Interna</h4>
+                    <h2 class="section-title">Ética, Cultura & <span>Gestión</span></h2>
+                    <p>En RISKOVA, la claridad hacia dentro se refleja hacia afuera. Nuestros equipos se rigen por
+                        políticas y códigos robustos que demuestran nuestra profesionalidad.</p>
+
+                    <div class="action-buttons mt-2">
+                        <button class="btn btn-outline open-modal" data-target="modal-etica"><i data-lucide="book"></i>
+                            Ver Código de Ética</button>
+                        <button class="btn btn-outline open-modal" data-target="modal-cultura"><i
+                                data-lucide="users"></i> Ver Cultura Interna</button>
+                    </div>
+                </div>
+
+                <div class="acc-wrapper fade-in delay-1">
+                    <!-- Política Integral de Gestión (Accordion) -->
+                    <div class="accordion-item active">
+                        <div class="accordion-header">
+                            <h4>Política Integral de Gestión</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>RISKOVA se compromete a prestar servicios de ingeniería estratégica y gestión del riesgo
+                                bajo principios de calidad, cumplimiento normativo, mejora continua y responsabilidad
+                                profesional.</p>
+                            <ul>
+                                <li>Cumplir los requisitos legales y reglamentarios aplicables.</li>
+                                <li>Garantizar la competencia técnica de nuestro equipo.</li>
+                                <li>Promover la prevención de riesgos laborales y organizacionales.</li>
+                                <li>Proteger la información confidencial de nuestros clientes.</li>
+                                <li>Mejorar continuamente nuestros procesos internos.</li>
+                                <li>Actuar con ética, transparencia y responsabilidad empresarial.</li>
+                            </ul>
+                            <p><em>Esta política es comunicada, comprendida y aplicada en todos los niveles de la
+                                    organización.</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA & Info -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <h2 class="footer-phrase">"En RISKOVA estructuramos sistemas que protegen la estabilidad empresarial,
+                    fortalecen el cumplimiento normativo y generan <span>confianza organizacional</span>."</h2>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <div class="footer-logo">
+                    <i data-lucide="shield"></i> <strong>RISK<span class="logo-ova">OVA</span></strong>
+                    Ingeniería y Gestión S.A.S.
+                </div>
+                <div class="footer-contact">
+                    <span><i data-lucide="mail"></i> contacto@riskova.com.co</span>
+                    <span><i data-lucide="phone"></i> +57 (300) 000-0000</span>
+                </div>
+                <div class="footer-copy">
+                    &copy; 2026 RISKOVA S.A.S. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
